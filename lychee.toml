@@ -4,9 +4,10 @@ timeout = 30
 no_progress = true
 
 # Publishers (Wiley, Elsevier, Springer, …) and Google Scholar often answer automated
-# requests with 403 or 429 although the page exists; count those as alive.
+# requests with 403 or 429 although the page exists; count those as alive. Sites behind a
+# bot challenge (e.g. fsr.eui.eu) answer GitHub's runners with 202; count that as alive too.
 # A real 404 still fails the check.
-accept = [200, 203, 204, 206, 403, 429]
+accept = [200, 202, 203, 204, 206, 403, 429]
 
 # LinkedIn answers automated requests with its own status 999. Charles University's
 # repository (handle prefix 20.500.11956) times out from GitHub's runners although the
