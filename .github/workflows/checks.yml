@@ -38,6 +38,7 @@ jobs:
         run: quarto render
 
       - name: Check links
+        id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
@@ -45,3 +46,10 @@ jobs:
             --root-dir ${{ github.workspace }}/_site
             './_site/**/*.html'
           fail: true
+
+      # Turn each broken link into an annotation, so it shows in the run overview and in
+      # GitHub's failure email without opening the log or the job summary.
+      - name: List broken links
+        if: failure() && steps.lychee.outcome == 'failure'
+        run: |
+          awk '/^### Errors in /{f=substr($0,15)} /^\* \[/{sub(/^\* /,""); print "::error title=Broken link in " f "::" $0}' lychee/out.md || true
