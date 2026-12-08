@@ -12,9 +12,9 @@ listing:
         - value: articles
           unit: [článek, články, článků]
           label: "v recenzovaných časopisech, mezi nimi Journal of Labor Economics"
-        - value: 176
+        - value: 185
           unit: [citace, citace, citací]
-          label: "podle Google Scholar (říjen 2026)"
+          label: "podle Google Scholar (prosinec 2026)"
         - value: 8
           unit: h-index
           label: "8 prací s nejméně 8 citacemi (Google Scholar)"

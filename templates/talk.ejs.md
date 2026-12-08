@@ -20,8 +20,9 @@ let year = null;
   <li <%= metadataAttrs(it) %>>
     <span class="when"><%- mon[Number(m) - 1] %> <%- y %></span>
     <div>
-      <div><span class="what"><% if (it.url) { %><a href="<%= esc(it.url) %>"><%= esc(it.event) %></a><% } else { %><%= esc(it.event) %><% } %></span>, <%= esc(cs ? (it.place_cs || it.place) : it.place) %><% if (role[it.role]) { %> · <%- role[it.role] %><% } %></div>
-      <div class="talk-title" lang="en"><%= esc(it.title) %></div>
+      <% const ev = cs ? (it.event_cs || it.event) : it.event; %>
+      <div><span class="what"><% if (it.url) { %><a href="<%= esc(it.url) %>"><%= esc(ev) %></a><% } else { %><%= esc(ev) %><% } %></span>, <%= esc(cs ? (it.place_cs || it.place) : it.place) %><% if (role[it.role]) { %> · <%- role[it.role] %><% } %></div>
+      <div class="talk-title" lang="<%- it.title_lang === 'cs' ? 'cs' : 'en' %>"><%= esc(it.title) %></div>
     </div>
   </li>
 <% } %>

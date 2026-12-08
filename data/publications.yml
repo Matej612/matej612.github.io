@@ -38,7 +38,7 @@
 
 - id: opatrny-2026-one-mistake
   type: working_paper
-  status: under_review
+  status: rr
   visible: true
   needs_review: false
   featured: false
@@ -93,7 +93,7 @@
   title: "Where agri-environment money goes: biodiversity potential, soil productivity and the Common Agricultural Policy"
   authors: [Matej Opatrny, Milan Ščasný]
   coauthors_display: with Milan Ščasný
-  journal: European Review of Agricultural Economics
+  journal: Ecological Economics
   year: 2026
   volume: ""
   issue: ""
@@ -107,13 +107,13 @@
 
 - id: opatrny-2026-optimal-inflation-rate
   type: working_paper
-  status: under_review
+  status: rr
   visible: true
   needs_review: false
   featured: false
   title: "Optimal Inflation Rate: A Meta-Analysis"
-  authors: [Matej Opatrny, Martin Opatrný, Tomáš Havránek, Z. Havránková, M. Hampl]
-  coauthors_display: with Martin Opatrný, Tomáš Havránek, Z. Havránková and M. Hampl
+  authors: [Matej Opatrny, Martin Opatrný, Tomáš Havránek, Zuzana Irsova, Mojmir Hampl]
+  coauthors_display: with Martin Opatrný, Tomáš Havránek, Zuzana Irsova and Mojmir Hampl
   journal: Journal of Economic Surveys
   year: 2026
   volume: ""
@@ -121,7 +121,7 @@
   pages: ""
   article_number: ""
   doi: ""
-  url: ""
+  url: "https://cepr.org/publications/dp21629"
   abstract: ""
   categories: [Meta-analysis]
   links: {}
@@ -149,14 +149,14 @@
 
 - id: opatrny-2026-coherent-homogeneous-llm
   type: working_paper
-  status: wip
+  status: under_review
   visible: true
   needs_review: false
   featured: false
   title: "Coherent but Homogeneous: Large Language Model Households in a Budget Microsimulation"
   authors: [Matej Opatrny, Milan Ščasný]
   coauthors_display: with Milan Ščasný
-  journal: ""
+  journal: Economic Analysis and Policy
   year: 2026
   volume: ""
   issue: ""
@@ -166,6 +166,41 @@
   url: ""
   abstract: ""
   categories: [Microsimulation]
+  links: {}
+
+- id: opatrny-2026-ets2-compensations-e3me-dasmod
+  type: working_paper
+  status: wip
+  visible: true
+  needs_review: false
+  featured: false
+  title: "Assessing Impacts of the EU ETS 2 and Direct Compensations for Households in Czechia: A Linked E3ME-DASMOD Microsimulation"
+  authors: [Matej Opatrny, Milan Ščasný]
+  coauthors_display: with Milan Ščasný
+  journal: IES Working Papers
+  year: 2026
+  volume: ""
+  issue: "31/2026"
+  pages: ""
+  article_number: ""
+  doi: ""
+  url: "https://ies.fsv.cuni.cz/assessing-impacts-eu-ets-2-and-direct-compensations-households-czechia-linked-e3me-dasmod"
+  abstract: >-
+    Energy poverty indicators were built to describe who is energy poor, yet they are increasingly
+    used to judge policy; the European Commission pays Social Climate Fund support only as Member
+    States reach targets that include fewer households in energy poverty. We show these indicators
+    can record a payment that relieved households as almost no improvement, and count the savings a
+    retrofit draws as deprivation. We build a dynamic microsimulation model of Czech households
+    (DASMOD) to evaluate the distributional impacts of a public programme that either supports
+    energy-efficiency investments in home insulation, heat pumps, or both, or mitigates adverse
+    social impacts by direct lump-sum compensations. Construction matters as much as policy: a cost
+    condition stated as a level of spending gives back 87 percent of a lump sum’s relief as induced
+    spending; one stated as a share of income records it as an improvement; an asset screen counts
+    saved payments as relief. Building programmes lower low-income high-cost indicators without an
+    asset screen by 7.1 to 10.5 percent, more than the targeted lump sum by resolved margins, and
+    their effect outlasts the payments; official headcounts barely move. Evaluations should fix
+    thresholds in advance and report several indicators with their precision.
+  categories: [Energy poverty, Microsimulation]
   links: {}
 
 - id: opatrny-2025-bridging-gap-m2lihc

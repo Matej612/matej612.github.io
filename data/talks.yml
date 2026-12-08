@@ -4,13 +4,52 @@
 # - id: 2027-01-short-name
 #   month: 2027-01              # YYYY-MM
 #   event: "Official event name"
+#   event_cs: "Oficiální název"  # optional; Czech pages use it instead of event
 #   place: "City, Country"
 #   place_cs: "Město, Země"
 #   url: "https://…"            # optional, event page; the event name links to it
 #   title: "Exact title of the paper presented"
+#   title_lang: cs              # optional; only when the title is not in English
 #   coauthors: [Ščasný]        # surnames, kept for the record (not shown on the site)
 #   role: presenter            # presenter | discussant | invited
 #   visible: true
+
+- id: 2026-12-seepia-final
+  month: 2026-12
+  event: "Final Conference of the SEEPIA Project"
+  event_cs: "Závěrečná konference projektu SEEPIA"
+  url: "https://seepia.cz/novinka/pozvanka-na-zaverecnou-konferenci-projektu-seepia/"
+  place: "Prague, Czech Republic"
+  place_cs: "Praha, Česko"
+  title: "Zemědělské dotace, daně a poplatky pohledem biodiverzity a adaptace: co ukázalo šest let výzkumu SEEPIA"
+  title_lang: cs
+  coauthors: [Máca, Ščasný, Czajkowski, Sobotka]
+  role: presenter
+  visible: true
+
+- id: 2026-11-ces-agri-environment
+  month: 2026-11
+  event: "14th Biennial Conference of the Czech Economic Society"
+  event_cs: "14. bienální konference České společnosti ekonomické"
+  url: "https://cse.cz/en/news/14th-biennial-conference-of-the-ces"
+  place: "Prague, Czech Republic"
+  place_cs: "Praha, Česko"
+  title: "Where agri-environment money goes: biodiversity potential, soil productivity and the allocation of CAP payments"
+  coauthors: [Ščasný]
+  role: presenter
+  visible: true
+
+- id: 2026-11-ces-measured-not-moved
+  month: 2026-11
+  event: "14th Biennial Conference of the Czech Economic Society"
+  event_cs: "14. bienální konference České společnosti ekonomické"
+  url: "https://cse.cz/en/news/14th-biennial-conference-of-the-ces"
+  place: "Prague, Czech Republic"
+  place_cs: "Praha, Česko"
+  title: "Measured but not moved: EU energy poverty indicators as evaluation criteria for Social Climate Fund recycling"
+  coauthors: [Ščasný]
+  role: presenter
+  visible: true
 
 - id: 2026-06-wcere
   month: 2026-06

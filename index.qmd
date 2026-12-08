@@ -12,9 +12,9 @@ listing:
         - value: articles
           unit: articles
           label: "in peer-reviewed journals, including the Journal of Labor Economics"
-        - value: 176
+        - value: 185
           unit: [citation, citations]
-          label: "on Google Scholar (October 2026)"
+          label: "on Google Scholar (December 2026)"
         - value: 8
           unit: h-index
           label: "8 papers cited at least 8 times each (Google Scholar)"

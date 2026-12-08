@@ -14,14 +14,24 @@
 #   url: https://…              # optional; makes the title a link
 #   visible: true
 
+- id: 2026-12-seepia-final
+  start: 2026-12-15
+  kind: conference
+  title_en: "Final Conference of the SEEPIA Project"
+  title_cs: "Závěrečná konference projektu SEEPIA"
+  detail_en: "Talk on what six years of SEEPIA research show about agricultural subsidies, taxes and charges for biodiversity and adaptation · Kampus Hybernská, Prague"
+  detail_cs: "Přednáška „Zemědělské dotace, daně a poplatky pohledem biodiverzity a adaptace: co ukázalo šest let výzkumu SEEPIA“ · Kampus Hybernská, Praha"
+  url: https://seepia.cz/novinka/pozvanka-na-zaverecnou-konferenci-projektu-seepia/
+  visible: true
+
 - id: 2026-11-ces-biennial
   start: 2026-11-27
   end: 2026-11-28
   kind: conference
   title_en: "14th Biennial Conference of the Czech Economic Society"
   title_cs: "14. bienální konference České společnosti ekonomické"
-  detail_en: "Paper accepted · Prague University of Economics and Business (VŠE), Prague"
-  detail_cs: "Přijatý příspěvek · Vysoká škola ekonomická v Praze"
+  detail_en: "Presented “Measured but not moved” and “Where agri-environment money goes” · Prague University of Economics and Business (VŠE), Prague"
+  detail_cs: "Prezentace „Measured but not moved“ a „Where agri-environment money goes“ · Vysoká škola ekonomická v Praze"
   url: https://cse.cz/en/news/14th-biennial-conference-of-the-ces
   visible: true
 
